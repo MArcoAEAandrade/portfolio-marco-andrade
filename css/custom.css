@@ -3,7 +3,62 @@
    Custom Styles (beyond Tailwind)
    ========================================================================= */
 
-/* --- Custom Properties --- */
+/* --- Updated Monochrome Design System --- */
+:root {
+  /* Primary palette */
+  --bg-primary: #ffffff;
+  /* Main background – white */
+  --bg-secondary: #f5f5f5;
+  /* Light gray sections */
+  --bg-card: #ffffff;
+  /* Card background */
+  --text-primary: #111111;
+  /* Main text – near‑black */
+  --text-secondary: #666666;
+  /* Secondary text – medium gray */
+  --border: #e5e5e5;
+  /* Light gray borders */
+  --accent: #111111;
+  /* Accent replaced by neutral dark */
+  --accent-light: #111111;
+  /* Same as accent for consistency */
+  --accent-bg: rgba(0, 0, 0, 0.08);
+  /* Subtle background for hover states */
+  --sidebar-width: 0px;
+  --topbar-height: 64px;
+}
+
+html.dark {
+  --bg-primary: #111111;
+  --bg-secondary: #0f0f0f;
+  --bg-card: #18181f;
+  --text-primary: #f1f1f1;
+  --text-secondary: #9ca3af;
+  --border: #262630;
+  --accent: #f1f1f1;
+  --accent-light: #f1f1f1;
+  --accent-bg: rgba(255, 255, 255, 0.08);
+}
+
+/* Utility classes for the old “accent” naming used in HTML */
+.bg-accent {
+  background-color: var(--accent);
+}
+
+.bg-accent-light {
+  background-color: var(--accent-light);
+}
+
+.text-accent {
+  color: var(--accent);
+}
+
+.border-accent {
+  border-color: var(--accent);
+}
+
+/* Preserve existing component styles – they now inherit the neutral palette */
+/* ... (the remainder of the file stays unchanged) */
 :root {
   --bg-primary: #f8f9fa;
   --bg-card: #ffffff;
@@ -43,13 +98,16 @@ body {
 ::-webkit-scrollbar {
   width: 6px;
 }
+
 ::-webkit-scrollbar-track {
   background: transparent;
 }
+
 ::-webkit-scrollbar-thumb {
   background: var(--border);
   border-radius: 3px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
   background: var(--text-secondary);
 }
@@ -276,15 +334,38 @@ html.dark .editorial-bio-tag {
   transform: translateY(0);
 }
 
-.pipeline-node:nth-child(1) { transition-delay: 0.1s; }
-.pipeline-node:nth-child(3) { transition-delay: 0.3s; }
-.pipeline-node:nth-child(5) { transition-delay: 0.5s; }
-.pipeline-node:nth-child(7) { transition-delay: 0.7s; }
-.pipeline-node:nth-child(9) { transition-delay: 0.9s; }
+.pipeline-node:nth-child(1) {
+  transition-delay: 0.1s;
+}
+
+.pipeline-node:nth-child(3) {
+  transition-delay: 0.3s;
+}
+
+.pipeline-node:nth-child(5) {
+  transition-delay: 0.5s;
+}
+
+.pipeline-node:nth-child(7) {
+  transition-delay: 0.7s;
+}
+
+.pipeline-node:nth-child(9) {
+  transition-delay: 0.9s;
+}
 
 @keyframes pulse {
-  0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.08); opacity: 0.85; }
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.08);
+    opacity: 0.85;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -313,6 +394,7 @@ html.dark .card-hover:hover {
   .card-hover {
     transition: none;
   }
+
   .card-hover:hover {
     transform: none;
   }
@@ -452,6 +534,7 @@ html.dark .service-card:hover {
   .service-card {
     transition: none;
   }
+
   .service-card:hover {
     transform: none;
   }
@@ -598,20 +681,24 @@ html.dark img {
 
 /* --- Print --- */
 @media print {
+
   .sidebar,
   .sidebar-overlay,
   .topbar,
   .contact-widget {
     display: none !important;
   }
+
   .main-content {
     margin-left: 0 !important;
     padding-top: 0 !important;
   }
+
   .card-hover:hover {
     transform: none;
     box-shadow: none;
   }
+
   .animate-on-scroll {
     opacity: 1;
     transform: none;
@@ -693,4 +780,17 @@ html.dark .topbar-nav-link:hover {
   box-shadow: 0 2px 8px rgba(239, 68, 68, 0.4);
 }
 
+/* ==========================================
+   BLACK & WHITE EDITORIAL DESIGN SYSTEM
+   ========================================== */
 
+:root {
+  --accent: #171717;
+  --accent-light: #404040;
+  --accent-bg: rgba(0, 0, 0, 0.06);
+  --text-primary: #171717;
+  --text-secondary: #737373;
+  --border: #e5e5e5;
+  --surface: #ffffff;
+  --background: #f5f5f5;
+}
