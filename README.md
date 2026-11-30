@@ -16,7 +16,7 @@ Um site estático, de página única, publicado no GitHub Pages. Nenhum framewor
 | 00 · Hero | Quem sou, o que faço, números dos projetos |
 | 01 · Método | Dados → Padrões → Comportamento → Hipóteses → Insights → Decisões |
 | 02 · Sobre | Trajetória, os três eixos (negócio, dados, comportamento) e dados rápidos |
-| 03 · Projetos | 4 cases em 8 etapas, com gráficos dos resultados reais |
+| 03 · Projetos | 5 cases em 8 etapas, com gráficos dos resultados reais |
 | 04 · Competências | Pesquisa, Analytics, Estratégia + matriz ferramenta × onde foi usada |
 | 05 · Trajetória | Linha do tempo (Gantt) e experiências no Banco BV e na Rumo |
 | 06 · Escritos | Textos publicados no Substack |
@@ -30,6 +30,7 @@ Um site estático, de página única, publicado no GitHub Pages. Nenhum framewor
 | Performance Comercial | 1.048.567 transações | [Customer-Commercial---Analytics](https://github.com/MArcoAEAandrade/Customer-Commercial---Analytics) |
 | Inclusão Financeira de Jovens Periféricos | PNADC + survey | [ic-inclusao-financeira](https://github.com/MArcoAEAandrade/ic-inclusao-financeira) |
 | Nubank além das fronteiras | 18 indicadores · 3 países | [nubank-international-expansion](https://github.com/MArcoAEAandrade/nubank-international-expansion) |
+| Jardim Botânico Gin — Plano de Marketing 2027 | Pesquisa secundária + plano | [PDF](docs/plano-marketing-jardim-botanico-gin-2027.pdf) |
 
 ---
 

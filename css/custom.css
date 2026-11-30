@@ -645,3 +645,4 @@ a.frag:hover { transform: translate(-3px, -3px); box-shadow: var(--shadow-hard);
 @media (max-width: 600px) {
   .mural-bar__label { gap: var(--s-3); }
 }
+.bars--wide .bar { grid-template-columns: 11ch 1fr 4ch; }
