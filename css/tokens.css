@@ -1,0 +1,103 @@
+/* =====================================================================
+   DESIGN TOKENS — Marco Andrade
+   Editorial Brutalism + Swiss + Contemporary Data Design
+   Fonte única da verdade para cor, tipo, espaço e movimento.
+   ===================================================================== */
+
+@font-face {
+  font-family: "Archivo";
+  src: url("../fonts/archivo-var.woff2") format("woff2-variations"),
+       url("../fonts/archivo-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Plex Mono";
+  src: url("../fonts/plex-mono-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Plex Mono";
+  src: url("../fonts/plex-mono-medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+:root {
+  /* ---------- Cor: base ---------- */
+  --coral:        #F44343;  /* marca — reconhecimento, nunca preenchimento indiscriminado */
+  --coral-ink:    #B3261E;  /* coral para texto pequeno sobre claro (5.7:1) */
+  --coral-soft:   #FBD3CF;  /* realce de marca-texto */
+  --ink:          #242424;  /* preto da marca */
+  --ink-deep:     #141414;  /* texto sobre coral (contraste AA) */
+  --paper:        #F2F0ED;  /* off-white */
+  --paper-2:      #E8E5E0;  /* off-white um tom abaixo (seções alternadas) */
+  --white:        #FFFFFF;
+
+  /* ---------- Cor: neutros funcionais ---------- */
+  --muted:        #6B6661;  /* texto secundário sobre claro (5:1) */
+  --muted-dark:   #A8A29C;  /* texto secundário sobre escuro (6:1) */
+  --line:         #242424;  /* fio editorial */
+  --line-soft:    rgba(36, 36, 36, .16);
+  --line-dark:    rgba(242, 240, 237, .18);
+
+  /* ---------- Cor: dados ---------- */
+  --data-hi:      var(--coral);   /* série em destaque */
+  --data-base:    var(--ink);     /* série de referência */
+  --data-muted:   #C9C4BE;        /* contexto / resto */
+  --data-track:   rgba(36, 36, 36, .08);
+
+  /* ---------- Tipografia ---------- */
+  --font-sans:    "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-mono:    "Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-stretch: 62%;          /* condensada extrema */
+  --display-weight:  850;
+
+  /* Escala fluida (min @ 360px → max @ 1440px) */
+  --fs-mono:   0.8125rem;                                  /* 13px meta/labels */
+  --fs-small:  0.875rem;                                   /* 14px */
+  --fs-body:   clamp(1rem, 0.96rem + 0.2vw, 1.125rem);     /* 16 → 18 */
+  --fs-lead:   clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);   /* 20 → 26 */
+  --fs-h3:     clamp(1.375rem, 1.2rem + 0.8vw, 1.875rem);  /* 22 → 30 */
+  --fs-h2:     clamp(3.5rem, 2rem + 7.5vw, 9rem);          /* 56 → 144 */
+  --fs-hero:   clamp(5.5rem, 2rem + 17vw, 17.5rem);        /* 88 → 280 */
+  --fs-stat:   clamp(2.25rem, 1.6rem + 2.8vw, 4.25rem);
+
+  --lh-tight:  0.86;
+  --lh-snug:   1.15;
+  --lh-body:   1.6;
+  --tracking-display: -0.01em;
+  --tracking-mono:     0.02em;
+
+  /* ---------- Espaço (base 4) ---------- */
+  --s-1: 4px;   --s-2: 8px;   --s-3: 12px;  --s-4: 16px;
+  --s-5: 24px;  --s-6: 32px;  --s-7: 48px;  --s-8: 64px;
+  --s-9: 96px;  --s-10: 128px;
+  --section-y: clamp(72px, 10vw, 160px);
+
+  /* ---------- Grid ---------- */
+  --max:    1440px;
+  --gutter: clamp(16px, 2vw, 32px);
+  --margin: clamp(20px, 5vw, 72px);
+
+  /* ---------- Bordas, raio, sombra ---------- */
+  --rule:     1px solid var(--line);
+  --rule-2:   2px solid var(--line);
+  --radius:   0;          /* identidade de cantos retos */
+  --radius-s: 2px;        /* apenas foco e chips */
+  --shadow:   none;       /* profundidade vem de contraste, não de sombra */
+  --shadow-hard: 6px 6px 0 var(--ink);  /* usada só em hover de botão */
+
+  /* ---------- Movimento ---------- */
+  --ease:     cubic-bezier(.2, .7, .1, 1);
+  --t-fast:   160ms;
+  --t-base:   320ms;
+  --t-slow:   900ms;
+
+  /* ---------- Camadas ---------- */
+  --z-nav: 50;
+  --z-menu: 60;
+}
